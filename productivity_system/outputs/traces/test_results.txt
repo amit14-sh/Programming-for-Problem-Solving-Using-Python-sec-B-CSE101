@@ -1,0 +1,35 @@
+test_empty_data_raises (tests.test_system.TestAnalysis.test_empty_data_raises) ... ok
+test_metrics_on_known_data (tests.test_system.TestAnalysis.test_metrics_on_known_data) ... ok
+test_no_completed_tasks_does_not_crash (tests.test_system.TestAnalysis.test_no_completed_tasks_does_not_crash) ... ok
+test_commas_quotes_unicode_survive_csv (tests.test_system.TestBoundary.test_commas_quotes_unicode_survive_csv) ... ok
+test_due_today_allowed (tests.test_system.TestBoundary.test_due_today_allowed) ... ok
+test_hours_limits (tests.test_system.TestBoundary.test_hours_limits) ... ok
+test_leap_day (tests.test_system.TestBoundary.test_leap_day) ... ok
+test_title_length_limit (tests.test_system.TestBoundary.test_title_length_limit) ... ok
+test_bad_category_priority (tests.test_system.TestInvalid.test_bad_category_priority) ... ok
+test_bad_dates (tests.test_system.TestInvalid.test_bad_dates) ... ok
+test_bad_hours (tests.test_system.TestInvalid.test_bad_hours) ... ok
+test_empty_title (tests.test_system.TestInvalid.test_empty_title) ... ok
+test_failed_complete_does_not_change_task (tests.test_system.TestInvalid.test_failed_complete_does_not_change_task) ... ok
+test_past_due_rejected (tests.test_system.TestInvalid.test_past_due_rejected) ... ok
+test_unknown_id_and_non_numeric_id (tests.test_system.TestInvalid.test_unknown_id_and_non_numeric_id) ... ok
+test_update_bad_field_or_value (tests.test_system.TestInvalid.test_update_bad_field_or_value) ... ok
+test_boundaries (tests.test_system.TestPriorityRule.test_boundaries) ... ok
+test_corrupt_number (tests.test_system.TestStorage.test_corrupt_number) ... ok
+test_empty_file (tests.test_system.TestStorage.test_empty_file) ... ok
+test_missing_columns (tests.test_system.TestStorage.test_missing_columns) ... ok
+test_missing_file_is_empty (tests.test_system.TestStorage.test_missing_file_is_empty) ... ok
+test_no_temp_files_left (tests.test_system.TestStorage.test_no_temp_files_left) ... ok
+test_unwritable_location (tests.test_system.TestStorage.test_unwritable_location) ... ok
+test_add_persists_to_csv (tests.test_system.TestValid.test_add_persists_to_csv) ... ok
+test_delete (tests.test_system.TestValid.test_delete) ... ok
+test_ids_increment_and_not_reused_after_delete (tests.test_system.TestValid.test_ids_increment_and_not_reused_after_delete) ... ok
+test_reopen_clears_completed_date (tests.test_system.TestValid.test_reopen_clears_completed_date) ... ok
+test_search_filters (tests.test_system.TestValid.test_search_filters) ... ok
+test_sorted_view_open_high_priority_first (tests.test_system.TestValid.test_sorted_view_open_high_priority_first) ... ok
+test_update_and_complete_sets_date (tests.test_system.TestValid.test_update_and_complete_sets_date) ... ok
+
+----------------------------------------------------------------------
+Ran 30 tests in 0.021s
+
+OK

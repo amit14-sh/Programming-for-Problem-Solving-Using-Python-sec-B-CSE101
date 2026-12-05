@@ -1,0 +1,74 @@
+$ python main.py list      (open tasks only, sorted by priority then due date; first 10 shown)
+ ID  Title                            Category  Priority Status      Due       
+-------------------------------------------------------------------------------
+ 11  Book train tickets               Personal  Critical Pending     2026-11-07
+ 16  Backup laptop                    Other     High     Pending     2026-09-29
+  7  Update expense sheet             Finance   High     Pending     2026-10-22
+  6  Reply to emails                  Other     High     Pending     2026-11-15
+  8  Review budget                    Finance   Medium   Pending     2026-10-15
+ 57  Call family                      Personal  Medium   Pending     2026-10-16
+ 56  Morning run                      Health    Medium   Pending     2026-10-27
+ 54  Renew passport                   Personal  Medium   In Progress 2026-11-15
+ 39  Call family                      Personal  Medium   Pending     2026-12-04
+ 41  Morning run                      Health    Low      In Progress 2026-10-06
+
+$ python main.py add "Submit capstone" Study 2026-12-08 --hours 3
+Added task #65 (priority High).
+
+$ python main.py search capstone
+ ID  Title                            Category  Priority Status      Due       
+-------------------------------------------------------------------------------
+ 65  Submit capstone                  Study     High     Pending     2026-12-08
+
+$ python main.py update 65 status "In Progress"
+Updated.
+
+$ python main.py complete 65 --hours 3.5
+Marked completed.
+
+$ python main.py search --category health --status pending
+ ID  Title                            Category  Priority Status      Due       
+-------------------------------------------------------------------------------
+ 56  Morning run                      Health    Medium   Pending     2026-10-27
+ 10  Doctor appointment               Health    Low      Pending     2026-10-24
+ 43  Doctor appointment               Health    Low      Pending     2026-11-07
+
+$ python main.py delete 65
+Deleted 'Submit capstone'.
+
+--- ERROR HANDLING DEMO (each returns exit code 1, no traceback) ---
+$ python main.py add "" Study 2026-12-08
+Error: title cannot be empty.
+  exit code: 1
+$ python main.py add "X" Gaming 2026-12-08
+Error: category must be one of ['Study', 'Work', 'Personal', 'Health', 'Finance', 'Other'], got 'Gaming'.
+  exit code: 1
+$ python main.py add "X" Study 2026-02-30
+Error: due_date must be a real date in YYYY-MM-DD format, got '2026-02-30'.
+  exit code: 1
+$ python main.py add "X" Study 2020-01-01
+Error: due_date cannot be in the past for a new task.
+  exit code: 1
+$ python main.py add "X" Study 2026-12-08 --hours abc
+Error: estimated_hours must be a number, got 'abc'.
+  exit code: 1
+$ python main.py update 999 title Z
+Error: No task with id 999.
+  exit code: 1
+$ python main.py update abc title Z
+Error: task id must be a whole number, got 'abc'.
+  exit code: 1
+$ python main.py update 1 status Done!
+Error: status must be one of ['Pending', 'In Progress', 'Completed'], got 'Done!'.
+  exit code: 1
+$ python main.py delete 999
+Error: No task with id 999.
+  exit code: 1
+
+--- Corrupt / empty data demo ---
+$ python main.py --data bad.csv list
+Error: CSV is missing required columns: ['actual_hours', 'category', 'completed_date', 'created_date', 'description', 'due_date', 'estimated_hours', 'priority', 'status', 'task_id', 'title']
+  exit code: 1
+$ python main.py --data missing.csv report
+Error: No tasks available to analyse. Add tasks or run: python main.py seed
+  exit code: 1

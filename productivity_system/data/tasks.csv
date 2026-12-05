@@ -1,0 +1,65 @@
+task_id,title,description,category,priority,status,created_date,due_date,completed_date,estimated_hours,actual_hours
+1,Clean workspace,Sample personal task,Personal,Medium,Completed,2026-09-29,2026-10-04,2026-10-03,1,1.34
+2,Book train tickets,Sample personal task,Personal,Critical,Completed,2026-11-19,2026-11-20,2026-11-20,0.5,0.31
+3,Prepare seminar slides,Sample study task,Study,Medium,Completed,2026-11-18,2026-11-22,2026-11-24,2,2.72
+4,Python lab assignment,Sample study task,Study,Medium,Completed,2026-11-19,2026-11-25,2026-11-27,1.5,1.05
+5,Update project plan,Sample work task,Work,Medium,Completed,2026-11-10,2026-11-16,2026-11-17,3,3.41
+6,Reply to emails,Sample other task,Other,High,Pending,2026-11-13,2026-11-15,,3,0.0
+7,Update expense sheet,Sample finance task,Finance,High,Pending,2026-10-20,2026-10-22,,0.5,0.0
+8,Review budget,Sample finance task,Finance,Medium,Pending,2026-10-08,2026-10-15,,1.5,0.0
+9,Write documentation,Sample work task,Work,Medium,Completed,2026-10-22,2026-10-27,2026-10-28,4,3.08
+10,Doctor appointment,Sample health task,Health,Low,Pending,2026-10-16,2026-10-24,,2,0.0
+11,Book train tickets,Sample personal task,Personal,Critical,Pending,2026-11-06,2026-11-07,,1,0.0
+12,Mock test practice,Sample study task,Study,Medium,Completed,2026-11-05,2026-11-09,2026-11-13,4,4.24
+13,Update project plan,Sample work task,Work,Low,Completed,2026-10-27,2026-11-05,2026-11-05,3,3.55
+14,Client status report,Sample work task,Work,Low,Completed,2026-10-13,2026-10-22,2026-10-24,2,1.51
+15,Mock test practice,Sample study task,Study,Low,Completed,2026-11-19,2026-11-29,2026-12-03,0.5,0.56
+16,Backup laptop,Sample other task,Other,High,Pending,2026-09-27,2026-09-29,,4,0.0
+17,Team meeting prep,Sample work task,Work,Medium,Completed,2026-11-02,2026-11-09,2026-11-10,1,1.32
+18,Backup laptop,Sample other task,Other,Low,Completed,2026-10-18,2026-10-27,2026-10-28,0.5,0.6
+19,Prepare seminar slides,Sample study task,Study,Low,Pending,2026-10-16,2026-10-25,,6,0.0
+20,Update project plan,Sample work task,Work,Medium,Completed,2026-10-10,2026-10-16,2026-10-15,6,7.0
+21,Prepare seminar slides,Sample study task,Study,High,Completed,2026-11-27,2026-11-29,2026-11-28,6,6.45
+22,Renew passport,Sample personal task,Personal,Low,Completed,2026-10-29,2026-11-07,2026-11-06,6,6.84
+23,Doctor appointment,Sample health task,Health,Medium,Completed,2026-10-21,2026-10-26,2026-10-26,2,1.44
+24,Prepare seminar slides,Sample study task,Study,Critical,Completed,2026-11-08,2026-11-09,2026-11-08,3,2.01
+25,Call family,Sample personal task,Personal,High,Completed,2026-10-25,2026-10-27,2026-10-26,0.5,0.63
+26,Mock test practice,Sample study task,Study,Low,Completed,2026-10-12,2026-10-22,2026-10-22,3,3.02
+27,Mock test practice,Sample study task,Study,Medium,Completed,2026-11-20,2026-11-26,2026-11-27,2,2.55
+28,Backup laptop,Sample other task,Other,Critical,Completed,2026-10-08,2026-10-09,2026-10-11,2,1.7
+29,Python lab assignment,Sample study task,Study,High,Completed,2026-11-22,2026-11-25,2026-11-24,2,3.05
+30,Fix login bug,Sample work task,Work,Critical,Completed,2026-10-08,2026-10-09,2026-10-13,4,6.11
+31,Review budget,Sample finance task,Finance,Medium,Completed,2026-10-17,2026-10-24,2026-10-24,2,1.32
+32,Team meeting prep,Sample work task,Work,Medium,Completed,2026-11-14,2026-11-19,2026-11-20,6,7.98
+33,Doctor appointment,Sample health task,Health,High,Completed,2026-11-27,2026-11-30,2026-11-28,1,1.34
+34,Prepare seminar slides,Sample study task,Study,Critical,Completed,2026-11-05,2026-11-06,2026-11-10,0.5,0.57
+35,Python lab assignment,Sample study task,Study,High,Completed,2026-11-30,2026-12-02,2026-11-30,6,8.77
+36,Client status report,Sample work task,Work,Low,Completed,2026-10-27,2026-11-06,2026-11-06,3,3.55
+37,Call family,Sample personal task,Personal,Medium,Completed,2026-10-29,2026-11-02,2026-11-02,4,5.09
+38,Team meeting prep,Sample work task,Work,High,Completed,2026-11-05,2026-11-07,2026-11-08,0.5,0.35
+39,Call family,Sample personal task,Personal,Medium,Pending,2026-11-29,2026-12-04,,1,0.0
+40,Fix login bug,Sample work task,Work,Low,Completed,2026-10-16,2026-10-24,2026-10-25,6,9.52
+41,Morning run,Sample health task,Health,Low,In Progress,2026-09-27,2026-10-06,,1.5,0.0
+42,Read research paper,Sample study task,Study,Low,Completed,2026-10-09,2026-10-18,2026-10-17,1,0.94
+43,Doctor appointment,Sample health task,Health,Low,Pending,2026-10-29,2026-11-07,,2,0.0
+44,Revise calculus notes,Sample study task,Study,Medium,Completed,2026-11-19,2026-11-24,2026-11-23,0.5,0.79
+45,Mock test practice,Sample study task,Study,Low,Completed,2026-11-21,2026-11-30,2026-11-29,4,6.18
+46,Doctor appointment,Sample health task,Health,Low,Completed,2026-10-15,2026-10-24,2026-10-23,0.5,0.36
+47,Write documentation,Sample work task,Work,Medium,Completed,2026-10-01,2026-10-07,2026-10-06,1,1.38
+48,Update expense sheet,Sample finance task,Finance,Low,In Progress,2026-11-17,2026-11-27,,4,0.0
+49,Python lab assignment,Sample study task,Study,Medium,Completed,2026-10-18,2026-10-25,2026-10-25,0.5,0.77
+50,Pay electricity bill,Sample finance task,Finance,Medium,Completed,2026-10-27,2026-11-01,2026-10-30,1,1.07
+51,Python lab assignment,Sample study task,Study,Medium,Completed,2026-11-23,2026-11-29,2026-11-30,1.5,1.5
+52,Write documentation,Sample work task,Work,Medium,Completed,2026-10-04,2026-10-09,2026-10-10,1.5,2.17
+53,Code review,Sample work task,Work,High,Completed,2026-09-29,2026-10-01,2026-10-05,1.5,0.96
+54,Renew passport,Sample personal task,Personal,Medium,In Progress,2026-11-09,2026-11-15,,2,0.0
+55,Review budget,Sample finance task,Finance,Medium,Completed,2026-10-20,2026-10-25,2026-10-29,0.5,0.57
+56,Morning run,Sample health task,Health,Medium,Pending,2026-10-21,2026-10-27,,2,0.0
+57,Call family,Sample personal task,Personal,Medium,Pending,2026-10-11,2026-10-16,,3,0.0
+58,Meal prep,Sample health task,Health,Medium,Completed,2026-10-12,2026-10-16,2026-10-20,2,2.43
+59,Code review,Sample work task,Work,Medium,Completed,2026-09-26,2026-10-01,2026-10-02,1.5,1.88
+60,Team meeting prep,Sample work task,Work,Medium,Completed,2026-11-21,2026-11-25,2026-11-29,3,4.01
+61,Yoga class,Sample health task,Health,Low,Completed,2026-11-01,2026-11-10,2026-11-12,4,5.4
+62,Morning run,Sample health task,Health,Medium,Completed,2026-10-24,2026-10-28,2026-11-01,1,1.21
+63,Yoga class,Sample health task,Health,Medium,Completed,2026-11-23,2026-11-30,2026-12-01,4,4.38
+64,Mock test practice,Sample study task,Study,High,Completed,2026-09-26,2026-09-28,2026-09-30,6,7.78

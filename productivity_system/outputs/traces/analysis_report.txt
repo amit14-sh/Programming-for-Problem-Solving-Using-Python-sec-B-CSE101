@@ -1,0 +1,55 @@
+
+=== PRODUCTIVITY SUMMARY ===
+Total Tasks                 : 64
+Completed                   : 50
+In Progress                 : 3
+Pending                     : 11
+Completion Rate Pct         : 78.1
+On Time Rate Pct            : 46.0
+Avg Days To Finish          : 6.16
+Estimate Accuracy Ratio     : 1.19
+Total Hours Logged          : 146.8
+Overdue Open                : 14
+
+--- Category summary ---
+           total  completed  hours  completion_rate_pct
+category                                              
+Work         16         16  57.78                100.0
+Study        18         17  52.95                 94.4
+Health       11          7  16.56                 63.6
+Personal      9          5  14.21                 55.6
+Finance       6          3   2.96                 50.0
+Other         4          2   2.30                 50.0
+
+--- Priority summary ---
+           total  completed  completion_rate_pct
+priority                                       
+Critical      6          5                 83.3
+High         11          8                 72.7
+Medium       30         25                 83.3
+Low          17         12                 70.6
+
+--- Weekly trend (last 6 weeks) ---
+             created  completed  completion_ratio_pct
+2026-11-01        7          7                 100.0
+2026-11-08        6          6                 100.0
+2026-11-15        4          4                 100.0
+2026-11-22       10          3                  30.0
+2026-11-29        5          9                 180.0
+2026-12-06        1          4                 400.0
+
+=== INSIGHTS ===
+1. Overall completion rate is 78.1% (50 of 64 tasks).
+2. Strongest category: Work (100.0% done). Weakest: Other (50.0%).
+3. Most productive day: Friday (10 tasks completed).
+4. 46.0% of completed tasks were finished on or before their due date.
+5. Time estimates: actual/estimated = 1.19, so effort is generally underestimated.
+6. Recent weekly output is rising (6.5/week vs 3.5/week before).
+7. 14 open task(s) are overdue and need attention.
+
+Charts saved:
+   outputs/charts/1_weekly_completion_trend.png
+   outputs/charts/2_category_completion_rate.png
+   outputs/charts/3_priority_breakdown.png
+   outputs/charts/4_weekday_productivity.png
+   outputs/charts/5_estimate_vs_actual.png
